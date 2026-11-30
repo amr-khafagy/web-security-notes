@@ -25,5 +25,7 @@ This repo is used to:
 - bug-bounty → methodology and recon process
 - scripts → simple automation tools
 
+PortSwigger lab writeups: [labs/portswigger](labs/portswigger/)
+
   ## Current Focus
 API Testing (PortSwigger Web Security Academy)
