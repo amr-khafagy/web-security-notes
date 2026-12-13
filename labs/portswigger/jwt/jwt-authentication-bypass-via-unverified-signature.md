@@ -54,8 +54,6 @@ The server accepted the token and returned the admin panel. From there I request
 
 The proof that the signature was never checked is that the signature bytes in the request are identical before and after the payload change.
 
-![The lab solved banner](images/04-lab-solved.jpg)
-
 ## Why It Works
 
 The JWT library is being used to decode the token rather than to verify it. Decoding only base64url-decodes the segments and parses the JSON, it does not prove the token was issued by the server. Because the application then reads `sub` to decide who the user is, and `sub` is attacker-controlled, any value placed there is trusted.
