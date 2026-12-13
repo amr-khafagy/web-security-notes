@@ -15,4 +15,5 @@ Personal writeups. Lab hostnames, cookies and tokens are replaced with placehold
 | [DOM-based vulnerabilities](dom-based/) | 7 |
 | [API testing](api-testing/) | 5 |
 | [Essential Skills](essential-skills/) | 2 |
-| **Total** | **119** |
+| [JWT](jwt/) | 1 |
+| **Total** | **120** |
