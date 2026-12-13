@@ -47,6 +47,8 @@ The signature segment is present and the algorithm is asymmetric, so the server 
 
 The server answered `302 Found` with `Location: /admin`, meaning it accepted the unsigned token and treated the session as an administrator. Following the redirect returned the admin panel, and from there `/admin/delete?username=carlos` removed the user.
 
+![JWT Editor tab with alg set to none, the token ending in a trailing dot, and the 302 response pointing to /admin](images/05-alg-none-token.jpg)
+
 The filter that is meant to stop this compares the algorithm name against one exact string. Writing it with different capitalisation (`None`, `NONE`, `nOnE`) gets past the comparison while the library still reads it as the unsecured algorithm.
 
 ## Why It Works
