@@ -1,6 +1,6 @@
 # Web Security Notes
 
-This repository contains my personal notes and hands-on learning from web security topics including PortSwigger labs and bug bounty practice.
+This repository contains my personal notes and hands-on writeups from the PortSwigger Web Security Academy labs.
 
 It includes:
 - Core web fundamentals
@@ -14,7 +14,7 @@ This repo is used to:
 - Document my learning while solving security labs
 - Summarize key concepts in web vulnerabilities
 - Keep reusable payloads and techniques
-- Build a structured knowledge base for bug bounty practice
+- Build a structured knowledge base across the 12 topics
 
 ## Structure
 - [labs/portswigger](labs/portswigger/) → PortSwigger Web Security Academy lab writeups
